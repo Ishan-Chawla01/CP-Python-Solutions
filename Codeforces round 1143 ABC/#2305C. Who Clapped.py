@@ -11,7 +11,6 @@ for _ in range(int(input())):
     #Checking for invalid
     for i in range(n-1):
         if abs(a[i]-a[i+1])>1:
-
             ans=-1
             break
     for i in range(n-1):
